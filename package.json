@@ -1,0 +1,14 @@
+{
+  "name": "diplom-project",
+  "private": true,
+  "scripts": {
+    "test": "hardhat test",
+    "demo": "hardhat run scripts/demo.js"
+  },
+  "devDependencies": {
+    "ethers": "6.16.0",
+    "hardhat": "2.28.0",
+    "solc": "0.8.30"
+  }
+}
+
